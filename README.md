@@ -1,4 +1,4 @@
-# 🚖 Ride Booking & Management System (Frontend)
+# 🚖 GoTrip - Ride Share Management System (Frontend)
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-blue)](https://ride-management-system-frontend-one.vercel.app)
 [![Backend API](https://img.shields.io/badge/Backend-API-green)](https://assigment-b5-a5-munna.vercel.app)
@@ -98,48 +98,19 @@ The project emphasizes:
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/md-munna-khan/Ride-Management-Frontend.git
-cd Ride-Management-Frontend
 
-## ⚙️ Setup Instructions
-
-### 1️⃣ Clone the Repository
-```bash
-git clone https://github.com/md-munna-khan/Ride-Management-Frontend.git
-cd Ride-Management-Frontend
 ```
 ####  Install Dependencies
 ```bash
-npm install
+
 ```
 #### Setup Environment Variables
 ```bash
-VITE_API_BASE_URL=https://assigment-b5-a5-munna.vercel.app
+VITE_API_BASE_URL=
 
 
 ```
 #### Run the Project
 ```bash
-npm run dev
-## 📊 API Endpoints (Examples)
 
-### 🧑‍🤝‍🧑 Rider Endpoints
-- **POST** `/rides/request` → Request a new ride  
-- **GET** `/rides/me` → Get my rides (with filters + pagination)  
-- **PATCH** `/rides/:id/status` → Update ride status (cancel/complete/etc.)  
-
----
-
-### 🚗 Driver Endpoints
-- **GET** `/rides/active` → Fetch active rides (available to accept)  
-- **PATCH** `/rides/:id/accept` → Accept a ride request  
-- **PATCH** `/rides/:id/complete` → Complete an assigned ride  
-- **GET** `/rides/earnings/me` → View driver earnings summary  
-
----
-
-### 🛠 Admin Endpoints
-- **GET** `/users/all-users` → Fetch all users (with filters + pagination)  
-- **PATCH** `/users/block/:id` → Block/Unblock a user  
-- **PATCH** `/drivers/approve/:id` → Approve driver verification request  
-- **GET** `/users/admin` → Get admin analytics & dashboard data  
+```

@@ -18,23 +18,23 @@ const faqData: FAQItem[] = [
   // General Questions
   {
     id: 1,
-    question: "What is RideFlow and how does it work?",
+    question: "What is GoTrip and how does it work?",
     answer:
-      "RideFlow is a ride-sharing platform that connects passengers with nearby drivers. Simply open the app, enter your destination, choose your ride type, and get matched with a driver in minutes.",
+      "GoTrip is a ride-sharing platform that connects passengers with nearby drivers. Simply open the app, enter your destination, choose your ride type, and get matched with a driver in minutes.",
     category: "general",
   },
   {
     id: 2,
-    question: "In which cities is RideFlow available?",
+    question: "In which cities is GoTrip available?",
     answer:
-      "RideFlow is currently available in over 50 cities across the country. We're constantly expanding to new locations. Check our app to see if we're available in your area.",
+      "GoTrip is currently available in over 50 cities across the country. We're constantly expanding to new locations. Check our app to see if we're available in your area.",
     category: "general",
   },
   {
     id: 3,
     question: "How do I create an account?",
     answer:
-      "Download the RideFlow app from the App Store or Google Play, tap 'Sign Up', and follow the prompts to create your account using your phone number or email address.",
+      "Download the GoTrip app from the App Store or Google Play, tap 'Sign Up', and follow the prompts to create your account using your phone number or email address.",
     category: "general",
   },
 
@@ -43,7 +43,7 @@ const faqData: FAQItem[] = [
     id: 4,
     question: "How do I book a ride?",
     answer:
-      "Open the app, enter your pickup location and destination, select your preferred ride type, and tap 'Book Ride'. You'll be matched with a nearby driver and can track their arrival in real-time.",
+      "Open the GoTrip app, enter your pickup location and destination, select your preferred ride type, and tap 'Book Ride'. You'll be matched with a nearby driver and can track their arrival in real-time.",
     category: "rider",
   },
   {
@@ -71,7 +71,7 @@ const faqData: FAQItem[] = [
   // Driver Questions
   {
     id: 8,
-    question: "How do I become a RideFlow driver?",
+    question: "How do I become a GoTrip driver?",
     answer:
       "To become a driver, you must be at least 21 years old, have a valid driver's license, vehicle registration, and insurance. Apply through our driver portal and complete the background check and vehicle inspection.",
     category: "driver",

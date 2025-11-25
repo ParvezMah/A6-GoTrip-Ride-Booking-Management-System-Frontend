@@ -39,7 +39,8 @@ export const adminApi = baseApi.injectEndpoints({
     }),
 getAnalytics: builder.query({
   query: () => ({
-    url: "/users/admin", 
+    url: "/users/me", 
+    // url: "/users/admin", 
     method: "GET",
   }),
   providesTags: ["ADMIN_ANALYTICS"],
